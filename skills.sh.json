@@ -27,6 +27,14 @@
       "skills": [
         "web-design-guidelines"
       ]
+    },
+    {
+      "title": "Thinking",
+      "description": "Skills for framing problems and reasoning through decisions before writing code.",
+      "skills": [
+        "problem-framing",
+        "first-principles-thinking"
+      ]
     }
   ]
 }
