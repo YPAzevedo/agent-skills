@@ -191,6 +191,30 @@ Preview URL: https://skill-deploy-abc123.vercel.app
 Claim URL:   https://vercel.com/claim-deployment?code=...
 ```
 
+### problem-framing
+
+Interrogates a problem before any work starts. Asks targeted questions about the core problem, the premise, assumptions, constraints, and success criteria, then produces a short problem brief.
+
+**Use when:**
+
+- "Are we solving the right problem?"
+- "Challenge this idea" or "poke holes in this"
+- "Question my assumptions"
+- A request names a solution instead of an outcome
+- Work is large, ambiguous, or hard to reverse
+
+### first-principles-thinking
+
+Analyzes complex problems from the ground up: challenges assumptions, decomposes to fundamental truths, rebuilds solutions, and stress-tests the conclusion.
+
+**Use when:**
+
+- Reasoning from first principles
+- Finding root causes
+- Redesigning a system or process
+- Reducing cost or complexity
+- Making strategic or technical decisions
+
 ## Installation
 
 ```bash
